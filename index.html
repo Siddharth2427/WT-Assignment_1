@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chennai Map with Hotspots</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Embedded CSS -->
+    <style>
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        .map-box {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        iframe {
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Chennai City Map – Hotspots</h1>
+
+<p style="text-align:center; color:green; font-size:16px;">
+    Click on areas of Chennai to view details
+</p>
+
+<!-- CHENNAI MAP -->
+<div class="map-box">
+    <img src="chennai_map.jpg" width="500" usemap="#chennaimap" alt="Chennai Map">
+
+    <map name="chennaimap">
+
+        <!-- North Chennai -->
+        <area shape="rect"
+              coords="250,20,420,180"
+              href="https://en.wikipedia.org/wiki/North_Chennai"
+              target="_blank"
+              alt="North Chennai">
+
+        <!-- Central Chennai -->
+        <area shape="rect"
+              coords="180,180,330,320"
+              href="https://en.wikipedia.org/wiki/Central_Chennai"
+              target="_blank"
+              alt="Central Chennai">
+
+        <!-- South Chennai -->
+        <area shape="rect"
+              coords="200,320,360,520"
+              href="https://en.wikipedia.org/wiki/South_Chennai"
+              target="_blank"
+              alt="South Chennai">
+
+        <!-- Ambattur -->
+        <area shape="rect"
+              coords="90,190,180,260"
+              href="https://en.wikipedia.org/wiki/Ambattur"
+              target="_blank"
+              alt="Ambattur">
+
+        <!-- Velachery -->
+        <area shape="rect"
+              coords="220,380,320,460"
+              href="https://en.wikipedia.org/wiki/Velachery"
+              target="_blank"
+              alt="Velachery">
+
+    </map>
+</div>
+
+<!-- LINKS -->
+<div style="text-align:center;">
+    <a href="https://www.google.com" target="_blank">Google</a> |
+    <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a>
+</div>
+
+<!-- FRAME -->
+<div style="text-align:center;">
+    <iframe src="https://www.wikipedia.org"
+            width="600"
+            height="300">
+    </iframe>
+</div>
+
+</body>
+</html>
